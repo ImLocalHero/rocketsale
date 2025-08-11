@@ -1,0 +1,2 @@
+# rocketsale
+gpt for losers
